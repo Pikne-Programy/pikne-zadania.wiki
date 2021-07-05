@@ -25,11 +25,11 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
   - [`POST /api/subject/create`](#post-apisubjectcreate)
   - [`POST /api/subject/info`](#post-apisubjectinfo)
   - [`POST /api/subject/permit`](#post-apisubjectpermit)
-  - [Exercise modification](#exercise-modification)
-    - [`GET /api/subject/exercise/list`](#get-apisubjectexerciselist)
-    - [`POST /api/subject/exercise/get`](#post-apisubjectexerciseget)
-    - [`POST /api/subject/exercise/update`](#post-apisubjectexerciseupdate)
-    - [`POST /api/subject/exercise/preview`](#post-apisubjectexercisepreview)
+- [Exercise modification](#exercise-modification)
+  - [`POST /api/subject/exercise/list`](#post-apisubjectexerciselist)
+  - [`POST /api/subject/exercise/get`](#post-apisubjectexerciseget)
+  - [`POST /api/subject/exercise/update`](#post-apisubjectexerciseupdate)
+  - [`POST /api/subject/exercise/preview`](#post-apisubjectexercisepreview)
 - [Auth](#auth)
   - [`POST /api/auth/register`](#post-apiauthregister)
   - [`POST /api/auth/login`](#post-apiauthlogin)
@@ -286,13 +286,15 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
 
 ```
 
+---
+
 ## Exercise modification
 
-### `GET /api/subject/exercise/list`
+### `POST /api/subject/exercise/list`
 
 | Method | URL                          | Description                    | Special status codes |
 | ------ | ---------------------------- | ------------------------------ | -------------------- |
-| GET    | `/api/subject/exercise/list` | get all Exercises from subject | 403, 404             |
+| POST   | `/api/subject/exercise/list` | get all Exercises from subject | 403, 404             |
 
 **Request**:
 
