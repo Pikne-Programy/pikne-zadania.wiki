@@ -520,6 +520,8 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
 }
 ```
 
+**note**: `number` can be `null`.
+
 ---
 
 ### `POST /api/user/delete`
@@ -565,7 +567,8 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
 
 ```
 
-**note**: Possible parameters to change are `number` and `name`.
+**note**: Possible parameters to change are `number` and `name`. \
+**note**: `number` can be `null`.
 
 ---
 
@@ -592,6 +595,8 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
   "number": 11
 }
 ```
+
+**note**: `number` can be `null`.
 
 ---
 
