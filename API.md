@@ -28,6 +28,7 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
 - [Exercise modification](#exercise-modification)
   - [`POST /api/subject/exercise/list`](#post-apisubjectexerciselist)
   - [`POST /api/subject/exercise/get`](#post-apisubjectexerciseget)
+  - [`POST /api/subject/exercise/add`](#post-apisubjectexerciseadd)
   - [`POST /api/subject/exercise/update`](#post-apisubjectexerciseupdate)
   - [`POST /api/subject/exercise/preview`](#post-apisubjectexercisepreview)
 - [Auth](#auth)
@@ -350,6 +351,31 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
 ```
 
 **note**: `content` is ExT-dependent, shown above is the EqEx one.
+
+---
+
+### `POST /api/subject/exercise/add`
+
+| Method | URL                         | Description      | Special status codes         |
+| ------ | --------------------------- | ---------------- | ---------------------------- |
+| POST   | `/api/subject/exercise/add` | add new exercise | 403, 409 (id already exists) |
+
+**Request**:
+
+```json
+{
+  "id": "fizyka/pociagi-dwa-2",
+  "content": "---\ntype: EqEx\nname: Pociągi dwa\n---\nZ miast \\(A\\) i \\(B\\) odległych o d=300km wyruszają jednocześnie\ndwa pociągi z prędkościami v_a=[40;60]km/h oraz v_b=[60;80]km/h.\nW jakiej odległości x=?km od miasta \\(A\\) spotkają się te pociągi?\nPo jakim czasie t=?h się to stanie?\n---\nt=d/(v_a+v_b)\nx=t*v_a\n"
+}
+```
+
+**Response**:
+
+```json
+
+```
+
+**note**: `content` is ExT-dependent, shown above is the EqEx one. 
 
 ---
 
