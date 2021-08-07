@@ -175,7 +175,7 @@ If there is an error (`4xx` or `5xx` status code), the API will return either no
 **note**: User will receive `done` only if authorized as Student. \
 **note**: User will receive `correct` only if authorized as teacher or admin. \
 **note**: `seed` property is optional. It may be given if a user is authorized as a teacher or admin. For students, it will be taken from a database. \
-**note**: With this request, it is NOT possible to access private exercises. See [`POST /api/exam/render`](#post-apiexamrender).
+**note**: With this request, it is NOT possible to access private exercises (if authorized as Student). See [`POST /api/exam/render`](#post-apiexamrender).
 
 ---
 
